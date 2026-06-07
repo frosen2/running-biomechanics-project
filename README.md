@@ -37,5 +37,4 @@ It's small enough to finish, real enough to learn from.
 
 ## 👤 Author
 
-Built by [Your Name] as a hands-on intro to embedded systems.  
-Feel free to fork it, break it, and make it better.
+Built by Florence Rosenthal as a hands-on intro to embedded systems.  
